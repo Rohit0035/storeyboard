@@ -1,0 +1,41 @@
+.sticky-buttons {
+      position: fixed;
+      top: 50%;
+      right: 0;
+      transform: translateY(-50%);
+      z-index: 1050;
+    }
+
+    .sticky-buttons .btn {
+      display: block;
+      margin-bottom: 0.5rem;
+    }
+
+    /* Outline version */
+.btn-default-outline {
+    position: relative;
+    display: inline-block;
+    background: transparent;
+    color: var(--accent-color);
+    font-size: 16px;
+    font-weight: 700;
+    line-height: 13px;
+    text-transform: capitalize;
+    border: 2px solid var(--accent-color);
+    padding: 17px 46px 17px 20px;
+    transition: all 0.5s ease-in-out;
+    overflow: hidden;
+    z-index: 0;
+}
+
+    @media (max-width: 767.98px) {
+      .sticky-buttons {
+        display: block;
+      }
+    }
+
+    @media (min-width: 768px) {
+      .mobile-bottom-btn {
+        display: none !important;
+      }
+    }
